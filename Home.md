@@ -10,4 +10,4 @@ attached is the following.
 4) Jupyter Notebook with the code
 
 
-![](https://github.com/gsnaveen/plotly-worldmap-mapping-2letter-CountryCode-to-3letter-country-code/blob/master/plotly-worldmapp.png)
+![](https://github.com/gsnaveen/plotly-worldmap-mapping-2letter-CountryCode-to-3letter-country-code/blob/master/plotly-worldmap.png)
